@@ -28,4 +28,4 @@ flowchart TD
     REG -->|3.3 V| LOAD["ESP32-S3, sensors,<br/>encoders, TB6612 VCC"]
 ```
 
-All blocks share a common ground.
+All blocks share a common ground(GND).
