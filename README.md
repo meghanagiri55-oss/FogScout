@@ -41,8 +41,8 @@ These are targets, not measured results.
 
 ```
 2S Li-ion + BMS -> fuse -> reverse-polarity protection -> switch
-    switch -> TB6612 VM -> motors
-    switch -> 3.3 V buck -> ESP32-S3, sensors, TB6612 VCC
+    switch -> 5 V buck -> HC-SR04
+          5 V buck -> 3.3 V regulator -> ESP32-S3, sensors, TB6612 VCC
 ```
 
 - A full pack is 8.4 V, so motor PWM duty is limited to about 70%.
