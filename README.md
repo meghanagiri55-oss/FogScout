@@ -54,10 +54,10 @@ Roam, detect, stop, report, avoid, then roam again. High IR scatter with high hu
 
 ## Roadmap
 
-- [ ] Write the spec
-- [ ] Draw the block diagram
-- [ ] Make the pin map and current budget
-- [ ] Simulate the fog sensor circuit in LTspice
+- [x] Write the spec
+- [x] Draw the block diagram
+- [x] Make the pin map 
+- [x] Simulate the fog sensor circuit in LTspice
 - [ ] Schematic (KiCad)
 - [ ] PCB layout and design rule check
 - [ ] Firmware
