@@ -2,7 +2,7 @@
 
 A small surveillance rover that senses fog, roams, and reports obstacles, built around an ESP32-S3 and a custom PCB.
 
-**Status: design stage (on paper). No hardware has been built or tested yet.**
+**Status: design complete Not yet fabricated or tested.**
 
 ## Why
 
@@ -59,7 +59,7 @@ Roam, detect, stop, report, avoid, then roam again. High IR scatter with high hu
 - [x] Make the pin map 
 - [x] Simulate the fog sensor circuit in LTspice
 - [x] Schematic (KiCad)
-- [ ] PCB layout and design rule check
+- [x] PCB layout and design rule check
 - [ ] Firmware
 
 ## Repository layout
